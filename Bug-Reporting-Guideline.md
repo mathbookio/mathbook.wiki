@@ -1,6 +1,6 @@
 How to write a bug report
 ===
-When it comes to reporting a bug, its very important that you provide the information needed so that the developer will be able to reproduce the bug.
+When it comes to reporting a bug, it's very important that you provide the information needed so that the developer will be able to reproduce the bug.
 
 Every bug report will need to provide the following information, so please make sure that you have this information available before you open an issue for a bug.
 
@@ -15,8 +15,11 @@ Every bug report will need to provide the following information, so please make 
   - Browser and its version
   - Screenshot
 
+***
+Just a few more things to keep in mind:
 
-**Note**: If you are unable to consistently reproduce the bug scenario, please make a note of it in the bug report so that we can prioritize the bug fix accordingly.
+- If you know a fix/workaround for the bug, please mention it in the bug report.
+- If you are unable to consistently reproduce the bug scenario, please make a note of it in the bug report so that we can prioritize the bug fix accordingly.
 
 Happy Bug Hunting!
 
