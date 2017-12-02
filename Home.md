@@ -9,3 +9,6 @@
 
 ### Want to report a Bug ?
 - Checkout the [Bug Reporting Guideline](https://github.com/JetJet13/mathbook/wiki/Bug-Reporting-Guideline) to get an idea of what we expect from a bug report.
+
+### Want to learn about our Tutorial Review Process ?
+-  Checkout the [Tutorial Review Process](https://github.com/JetJet13/mathbook/wiki/Tutorial-Review-Process)
