@@ -20,6 +20,7 @@ Just a few more things to keep in mind:
 
 - If you know a fix/workaround for the bug, please mention it in the bug report.
 - If you are unable to consistently reproduce the bug scenario, please make a note of it in the bug report so that we can prioritize the bug fix accordingly.
+- Please double check and make sure that the bug you are trying to report has not been reported already. You can check by going through the issues list and scanning the ones that are tagged with `bug`
 
 Happy Bug Hunting!
 
