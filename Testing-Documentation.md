@@ -24,9 +24,9 @@ function(err, source, params = {}) {
 It's very simple and easy to test.
 ```javascript
 it("should return an error with a details property that contains source and params properties", () => {
-   const mockError = new Error("testing error") // mock error
-   const mockSource = "source::of:truth" // mock source
-   const mockParams = { foo: "hello", bar: "world" } // mock params
+   const mockError = new Error("testing error")
+   const mockSource = "source::of:truth"
+   const mockParams = { foo: "hello", bar: "world" }
    
    const result = errorTransformer(mockError, mockSource, mockParams)
    expect(result).instanceOf(Error)
