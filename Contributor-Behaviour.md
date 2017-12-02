@@ -4,4 +4,4 @@ All contributors of Mathbook are expected to be respectful and considerate towar
 
 There are no silly questions or suggestions, so feel free to share anything that comes to mind. 
 
-The common goal we all share is to grow our community of contributors and make Mathbook the best online resource for learning mathematics. 
+The common goal we all share is to grow the community of contributors and make Mathbook the best online resource for learning mathematics. 
