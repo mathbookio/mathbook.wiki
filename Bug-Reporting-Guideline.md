@@ -4,10 +4,10 @@ When it comes to reporting a bug, it's very important that you provide the infor
 
 Every bug report will need to provide the following information, so please make sure that you have this information available before you open an issue for a bug.
 
-- **Description** - what is the bug about and who does it affect.
-- **How to Reproduce** - what are the steps needed to reproduce the bug.
-- **Actual Result** - what happens when this bug occurs.
-- **Expected Result** - what did we expect to happen
+- **Description** - what is the bug about and who does it affect?
+- **How to Reproduce** - what are the steps needed to reproduce the bug?
+- **Actual Result** - what happens when this bug occurs?
+- **Expected Result** - what did we expect to happen?
 - **Additional Information** (Optional) - you can also provide additional information if you think it will help with the reproduction of the bug.
   - System Information
     - Operating System
