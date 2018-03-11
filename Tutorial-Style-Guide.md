@@ -15,7 +15,7 @@ To start, we should note that Mathbook is currently designed with [Bulma CSS](ht
   </div>
 </div>
 ``` 
-
+[Live Example](https://jsfiddle.net/s98xcxbh/1/)
 ### Displaying a note of something
 ```html
 <div class="message is-info" style="white-space:normal;">
@@ -25,7 +25,7 @@ To start, we should note that Mathbook is currently designed with [Bulma CSS](ht
   </div>
 </div>
 ```
-
+[Live Example](https://jsfiddle.net/daj4o3u6/4/)
 ### Displaying a Table
 for reference: [Bulma CSS Table](https://bulma.io/documentation/elements/table/)
 ```html
@@ -33,15 +33,19 @@ for reference: [Bulma CSS Table](https://bulma.io/documentation/elements/table/)
   <thead>
     <tr>
       <th>Table Header 1</th>
+      <th>Table Header 2</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td>Table Cell 1</td>
+      <td>Table Cell 2</td>
     </tr>
   </tbody>
 </table>
 ```
-
+[Live Example](https://jsfiddle.net/7oz9gzwr/5/)
 ### End of Proof
-If you are going to include an example or a proof, we like to use the `\square` icon (white empty square) to denote an [end of proof/example](https://en.wikipedia.org/wiki/Tombstone_(typography))
+If you are going to include an example or a proof, we like to use the `\square` icon (white empty square) to denote an [end of proof/example](https://en.wikipedia.org/wiki/Tombstone_(typography)).
+
+[Here's an example using \square](https://jsfiddle.net/9g4L0s4c/8/)
