@@ -12,3 +12,6 @@
 
 ### Want to learn about our Tutorial Review Process ?
 -  Checkout the [Tutorial Review Process](https://github.com/JetJet13/mathbook/wiki/Tutorial-Review-Process)
+
+### Check out the Tutorial Style Guide
+- [The style guide](https://github.com/JetJet13/mathbook/wiki/Tutorial-Style-Guide) goes over the format expected for certain kinds of content in a tutorial.
