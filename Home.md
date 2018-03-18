@@ -15,3 +15,6 @@
 
 ### Check out the Tutorial Style Guide
 - [The style guide](https://github.com/JetJet13/mathbook/wiki/Tutorial-Style-Guide) goes over the format expected for certain kinds of content in a tutorial.
+
+### Get Mathbook Up and Running using Docker
+- [Up and Runnig with Docker](https://github.com/JetJet13/mathbook/wiki/Up-and-Running-with-Docker)
