@@ -43,7 +43,7 @@ Open `local.json` in your favorite IDE and paste in the following,
 ```
 If you want your local setup to have authentication functionality, then you will need to provide a `clientId`, and a `clientSecret`. The values for those 2 properties will come from the OAuth Application that you will need to create on GitHub.
 
-**Important Note** The docker image that we will be building using `docker-compose` will use all the values you set in your `local.json` except for `host` and `port` because those values will be overridden when run the docker services.
+**Important Note** The docker image that we will be building using `docker-compose` will use all the values you set in your `local.json` except for `host` and `port` because those values will be overridden when we startup our docker services.
 
 ## Getting it Running
 Now, all that you to do get Mathbook up and running is the following,
