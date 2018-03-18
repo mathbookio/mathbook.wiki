@@ -18,3 +18,6 @@
 
 ### Get Mathbook Up and Running using Docker
 - [Up and Runnig with Docker](https://github.com/JetJet13/mathbook/wiki/Up-and-Running-with-Docker)
+
+### Sample Local Config. File
+- If you're looking for the sample `JSON` file for defining your local configuration environment, [you can find it here](https://github.com/JetJet13/mathbook/wiki/Sample-Local-Configuration-File-(local.json))
