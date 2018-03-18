@@ -1,4 +1,6 @@
-Below is sample configuration file for a local envrionment setup. You can modify this file to include any additional property that is defined in `config/config.js`.
+Below is sample configuration file for a local environment setup. Make sure that you create this file in the config folder: `config/local.json`
+
+**Note**: You can modify this file to include any additional property that is defined in `config/config.js`.
 
 ```json
 {
