@@ -8,7 +8,7 @@ You only need to setup a GitHub OAuth Application if you're looking to get authe
 4. Then click on `New OAuth App`
 5. You will then be navigated to a page that looks similar to this,
 
-![screenshot](https://github.com/jetjet13/mathbook/blob/develop/setting-up-mathbook-app.png)
+![screenshot](https://github.com/jetjet13/mathbook/blob/develop/doc-assets/setting-up-mathbook-app.png)
 
 6. Confirm that the `Homepage URL` and `Authorization callback URL` you entered match what you see in the screenshot
    above.
