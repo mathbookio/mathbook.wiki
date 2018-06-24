@@ -9,7 +9,7 @@ Once a tutorial has been reviewed and approved, it needs to merged. Merging is c
  
 After 3 days have passed and the tutorial remains in a state of approval, it will be merged and added to Mathbook. That tutorial will then be added to the next release of Mathbook, which depending on the number of tutorials, features and bug fixes, can vary (from the same day to a week).
 
-All pull requests for tutorials that have been submitted for review live [here](https://github.com/JetJet13/mathbook/pulls).
+All pull requests for tutorials that have been submitted for review live [here](https://github.com/mathbookio/mathbook/pulls).
         
 ### What do I need to do ?
 
